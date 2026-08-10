@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Conditional statement</h1>
+    <script>
+        let age=10;
+        if(age>=18){
+            console.log("allowded");
+        }
+        else{
+            console.log("not allowded");
+        }
+        let province="punjab"
+        if(province=="punjab"){
+            console.log("Allowded");
+
+        }
+        else{
+            console.log("not Allowded");
+        }
+        let isitrainingoutside=false
+        if(isitrainingoutside==true){
+            console.log("bring umbrellea");
+        }
+        else{
+            console.log("good to go");
+        }
+        let licensepassed=4
+        if(licensepassed==4){
+            console.log("you can go")
+        }
+        let grade="A"
+        if(grade=="A"){
+            console.log("Grade A")
+            
+        }
+        else if(grade="B"){
+            console.log("Grade B")
+        }
+        else if(grade=="C"){
+            console.log("GRADE C")
+        
+        }
+        else if(grade=="D"){
+        console.log("GRADE D")
+        }
+        else{
+            console.log("GRADE F")
+        }
+        let userprovince="sindh"
+
+        let userage=20
+        if(userprovince=="Punjab"&&userage>=18){
+            console.log("Allowded to go")
+        }
+        if(userprovince=="balochistan"||userprovince=="sindh"){
+            console.log("NOT ALLOWED TO GO")
+        }
+        isitrainingoutside!="true"
+        if(isitrainingoutside=="True"){
+            console.log("IT IS RAINING")
+        }
+        else{
+            console.log("IT IS NO RAINING")
+        }
+        let weight=100
+        let height=1.77
+        let bmi=weight/(height**2)
+        if(bmi<18.5){
+            alert ("YOU ARE UNDER WEIGHT")
+        }
+        else if(bmi>=18.5&& bmi<=24.9)
+        {
+            alert("YOU ARE HEALTHY")
+        }
+        else if(bmi>=24.5&& bmi<=29.5){
+            alert("YOU ARE OVER WIEGHT")
+        }
+        else if(bmi>=29.5&& bmi<=39.9){
+            alert(" YOU ARE OBESE")
+        }else if(bmi>=39.9 && bmi<=40 ){
+            alert(" YOU ARE SEVERELY OBESE")
+        }
+        for(let i=1;i<=20;i=i+2){
+            console.log(i)
+        }
+    
+
+    </script>
+</body>
+</html>
