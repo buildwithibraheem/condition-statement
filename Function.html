@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>
+        Functions with parametres and arguments
+
+    </h1>
+    <script>
+        function greet() {
+            console.log("HELLO")
+        }
+        greet()
+        greet()
+        greet()
+        greet()
+
+        function Calculatebmi(weight,height){
+         
+            let bmi=weight/height**2
+            console.log(bmi)
+        }
+        Calculatebmi(80.9,1.56)
+        Calculatebmi(90.3,2.56) 
+        Calculatebmi(220,1.45)
+
+        function calculatepercentage(obtainedmarks,totalmarks){
+            let percentage=obtainedmarks/totalmarks*100
+            return percentage
+        }
+         let per1=calculatepercentage(941,1100)
+         let per2=calculatepercentage(454,600)
+         if(per1>50){
+            console.log("good")
+         }
+         else{
+            console.log("not good")
+         }
+         if(per2>50){
+            console.log("good")
+         }
+         else{
+            console.log("not good")
+         }
+         
+
+ function calculatearea(length,width){
+    let area=length*width
+    console.log(area)
+ }
+ calculatearea(14,26)
+ 
+ function calculatecompoundintrest(p,r,n,t){
+    let a=p*(1+r/n)**n*t
+ return a
+}
+let calculate=calculatecompoundintrest(1000,0.05,1,6)
+console.log(calculate)
+     </script>
+</body>
+</html>

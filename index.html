@@ -88,9 +88,19 @@
         }
         for(let i=1;i<=20;i=i+2){
             console.log(i)
-        }
-    
 
-    </script>
+        }
+
+        let username=prompt("What is your name")
+        while(username!="Ali"){
+            username=prompt("Again,Enter your name")
+            let friendAge=prompt("Enter your age")
+            friendAge=Number(friendAge)
+            while(friendAge<=0){
+                friendAge=prompt("Wrong,Enter your Age")
+            }
+        }
+        
+         </script>
 </body>
 </html>
